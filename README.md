@@ -25,6 +25,11 @@ Think of it as a standing briefing you give Claude once, so you never have to re
 | [morning-brief](./morning-brief.skill) | Daily briefing pulled from your connected tools: calendar, email, Jira, and more. Onboards itself on first run. |
 | [voice-setup](./voice-setup.skill) | Interviews you about your writing style, saves it to memory, and outputs a portable voice prompt you can use anywhere. |
 | [profile-builder](./profile-builder.skill) | Interviews you and writes a clean, paste-ready Claude profile (Settings → Profile). Also audits and cleans up existing profiles. | 
+| [meeting-recap-autopilot](./meeting-recap-autopilot.skill) | Watches your inbox for meeting notes, posts recaps to Slack, and stages Gmail drafts. Skips one-on-ones and holds sensitive meetings for you. |
+| [daily-team-pulse](./daily-team-pulse.skill) | Interviews you once, then sets up a short weekday post: what you're on, where you need help, and what's coming up. |
+| [jira-ticket-writing-expert](./jira-ticket-writing-expert.skill) | Works out if a ticket is a bug, story, or task, lists the gaps, and rewrites it so nobody has to guess. |
+| [jira-commenting](./jira-commenting.skill) | Reads the whole thread before commenting, tags the right person, and flags contradictions before posting. |
+| [working-agreement-facilitator](./working-agreement-facilitator.skill) | Facilitates your team to a finished working agreement: live, by interview, or from messy session notes. |
 
 
 > To install: click the skill link → **Raw** → Save As → upload to Claude via Settings → Skills.
