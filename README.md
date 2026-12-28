@@ -30,6 +30,7 @@ Think of it as a standing briefing you give Claude once, so you never have to re
 | [jira-ticket-writing-expert](./jira-ticket-writing-expert.skill) | Works out if a ticket is a bug, story, or task, lists the gaps, and rewrites it so nobody has to guess. |
 | [jira-commenting](./jira-commenting.skill) | Reads the whole thread before commenting, tags the right person, and flags contradictions before posting. |
 | [working-agreement-facilitator](./working-agreement-facilitator.skill) | Facilitates your team to a finished working agreement: live, by interview, or from messy session notes. |
+| [plain-language-writing](./plain-language-writing.skill) | Drafts and reviews emails, Slack messages, tickets, and docs using the plain-language principles in ISO 24495-1. |
 
 
 > To install: click the skill link → **Raw** → Save As → upload to Claude via Settings → Skills.
